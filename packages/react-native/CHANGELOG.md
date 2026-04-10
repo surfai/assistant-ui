@@ -1,5 +1,13 @@
 # @assistant-ui/react-native
 
+## 0.1.11
+
+### Patch Changes
+
+- 0d2d2f3: fix: export ExportedMessageRepository and ExportedMessageRepositoryItem from react-native
+- Updated dependencies [f20b9ca]
+  - @assistant-ui/core@0.1.14
+
 ## 0.1.10
 
 ### Patch Changes

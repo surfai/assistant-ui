@@ -1,5 +1,13 @@
 # @assistant-ui/react-ai-sdk
 
+## 1.3.19
+
+### Patch Changes
+
+- a5bce86: fix: preserve latest thread token usage during pending turns
+- Updated dependencies [f20b9ca]
+  - @assistant-ui/core@0.1.14
+
 ## 1.3.18
 
 ### Patch Changes
